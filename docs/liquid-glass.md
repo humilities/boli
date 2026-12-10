@@ -87,6 +87,8 @@ Super+Return 仍然开 kitty。Super+Shift+Return 仍指向之前那个客户端
 - **液态玻璃**：圆角 64，折射 220，没有 RGB 色差，薄一层暖白，背后的字应该还能读。
 - **原生终端**：关掉液态着色器，回到原来的透明度和模糊。圆角是 `rounding_lua` 48（桌面默认是 12），比之前的 20 更圆。液态玻璃的圆角和折射不动。
 
+2026-12-10 16:20 这版能看见的折射又被盖住了。kitty 背景透明度 0.4，再加浅色底，把圆角上的弯折涂成一块白。玻璃方案现在把 kitty `background_opacity` 设为 0，tint 收到 0.08。圆角、厚度和折射率没改。字形仍然不透明。nvim 和 grok 如果自己铺了不透明底色，那一块还是看不到壁纸折射。
+
 ```bash
 glass-mode glass
 glass-mode native
