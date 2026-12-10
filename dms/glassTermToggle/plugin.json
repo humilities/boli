@@ -1,0 +1,12 @@
+{
+  "id": "glassTermToggle",
+  "name": "终端玻璃",
+  "description": "在原生终端和液态玻璃之间切换",
+  "version": "1.0.0",
+  "author": "rugers",
+  "type": "widget",
+  "capabilities": ["dankbar-widget"],
+  "component": "./GlassTermToggle.qml",
+  "icon": "blur_on",
+  "permissions": ["process"]
+}
