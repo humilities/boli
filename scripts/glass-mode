@@ -44,7 +44,7 @@ hl.window_rule({
 	name = "kitty-native",
 	match = { class = "kitty" },
 	["hyprliquid:effect"] = "none",
-	["hyprliquid:rounding_lua"] = 20,
+	["hyprliquid:rounding_lua"] = 48,
 	no_blur = false,
 	no_dim = false,
 })

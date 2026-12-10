@@ -85,7 +85,7 @@ Super+Return 仍然开 kitty。Super+Shift+Return 仍指向之前那个客户端
 按钮跑的是 `~/.local/bin/glass-mode`。它改 `~/.config/hypr/glass-choice.lua` 和 `~/.config/kitty/glass-mode.conf`，然后 `hyprctl reload`，并向正在运行的 kitty 发 `SIGUSR1` 让它们重读配置。
 
 - **液态玻璃**：圆角 64，折射 220，没有 RGB 色差，薄一层暖白，背后的字应该还能读。
-- **原生终端**：关掉液态着色器，回到原来的透明度和模糊。
+- **原生终端**：关掉液态着色器，回到原来的透明度和模糊。圆角是 `rounding_lua` 48（桌面默认是 12），比之前的 20 更圆。液态玻璃的圆角和折射不动。
 
 ```bash
 glass-mode glass
